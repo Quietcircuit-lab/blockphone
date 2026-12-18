@@ -3,7 +3,7 @@
   "id": "blockphone",
   "version": "${version}",
   "name": "BlockPhone",
-  "description": "Ein Handy für Minecraft: Blockruf, Pixel-SMS, Crafttok, Minegram, Snake und Jump and Run. Öffnen mit P.",
+  "description": "A smartphone for Minecraft: call friends, send texts, watch Crafttok, share Minegram photos and play Snake and Jump and Run. Open it with P.",
   "authors": [
     "BlockPhone"
   ],
